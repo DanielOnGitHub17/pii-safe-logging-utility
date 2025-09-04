@@ -1,0 +1,2 @@
+# No external deps required for the small demo, but pin python for clarity
+# If you add NER or production libs, list them here.
