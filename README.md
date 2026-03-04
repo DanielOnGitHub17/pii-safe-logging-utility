@@ -104,11 +104,3 @@ Security & privacy posture
 
 - Default to MINIMAL audit level and explicit consent to minimize accidental collection.
 - Redaction is the default; DIAG replaces raw PII with SHA-256 digests to allow safe correlation.
-
-Contact / next steps
-
-If you want, I can:
-- Add a Python logging.Handler wrapper to integrate with the standard `logging` module.
-- Replace heuristics with an optional, configurable NER/PII backend.
-- Add configurable retention and export/ingest hooks to secure storage.
-
